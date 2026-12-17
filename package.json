@@ -1,0 +1,1 @@
+{"dependencies":{"@mapplsworld/immersive":"latest","@mapplsworld/maps-gl":"latest","@mapplsworld/sdk":"latest"},"devDependencies":{"vite":"^6.0.0"},"name":"property-explorer","private":true,"scripts":{"build":"vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"0.1.0"}

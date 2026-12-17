@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; }
+header { padding: 16px 20px; }
+header h1 { margin: 0; font-size: 22px; }
+header p { margin: 4px 0 0; color: #94a3b8; }
+main { display: grid; grid-template-columns: 1.6fr 1fr; gap: 16px; padding: 0 20px 20px; }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; } }
+#map-wrap { position: relative; min-height: 520px; border-radius: 12px; overflow: hidden; background: #1e293b; }
+#map { position: absolute; inset: 0; }
+#map-fallback { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; padding: 24px; }
+#map-fallback[hidden] { display: none; }
+aside { display: grid; gap: 16px; align-content: start; }
+.card { background: #1e293b; border-radius: 12px; padding: 16px; }
+.card h2 { margin: 0 0 10px; font-size: 16px; }
+.card ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.muted { color: #94a3b8; font-size: 13px; }
+.row { display: flex; gap: 8px; margin-top: 12px; }
+input, button { font: inherit; border-radius: 8px; border: 1px solid #334155; padding: 9px 11px; }
+input { flex: 1; background: #0f172a; color: inherit; width: 100%; }
+button { background: #2563eb; color: #fff; border: none; cursor: pointer; }
+form { display: grid; gap: 8px; }
+code { background: #0f172a; padding: 1px 5px; border-radius: 4px; }

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Property Explorer — Navakruthi Garden Bay</title>
+</head>
+<body>
+  <header>
+    <h1>Property Explorer</h1>
+    <p>Navakruthi Garden Bay · Andapura, Bengaluru · 2 &amp; 3 BHK · RERA completion Dec 2028</p>
+  </header>
+  <main>
+    <section id="map-wrap">
+      <div id="map"></div>
+      <div id="map-fallback" hidden>
+        <h2>Add your Mappls key to load the 3D map</h2>
+        <p>Copy <code>.env.example</code> to <code>.env</code>, paste your publishable key as <code>VITE_MAPPLS_KEY</code>, then restart <code>npm run dev</code>.</p>
+        <p>Project location: 12.83011, 77.70095 (Andapura, Bengaluru South)</p>
+      </div>
+    </section>
+    <aside>
+      <section class="card">
+        <h2>Commute &amp; neighbourhood</h2>
+        <ul>
+          <li><strong>Delta Electronics Bommasandra metro</strong> — 1.81 km</li>
+          <li><strong>Electronic City Phase 1</strong> — 4.47 km · ~18 min peak (estimate)</li>
+          <li><strong>Outer Ring Road tech corridor</strong> — 10.63 km · ~43 min peak (estimate)</li>
+          <li><strong>Heelalige railway station</strong> — 2.17 km</li>
+        </ul>
+        <div class="row">
+          <input id="search" type="text" placeholder="Search nearby: school, hospital, metro…" />
+          <button id="search-btn">Search</button>
+        </div>
+        <ul id="results"></ul>
+      </section>
+      <section class="card">
+        <h2>Approvals checklist</h2>
+        <p class="muted">“Filed” = document uploaded to Karnataka RERA; contents/validity not checked.</p>
+        <ul id="approvals"></ul>
+      </section>
+      <section class="card">
+        <h2>Book a site visit</h2>
+        <form id="lead-form">
+          <input name="name" required placeholder="Your name" />
+          <input name="phone" required placeholder="Phone / WhatsApp" />
+          <input name="date" type="date" />
+          <button type="submit">Request site visit</button>
+        </form>
+        <p id="lead-msg" class="muted"></p>
+      </section>
+    </aside>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
